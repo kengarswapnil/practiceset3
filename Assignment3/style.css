@@ -1,0 +1,35 @@
+.heading{
+  height: auto;
+  width: 300px;
+  border: 1px solid black;
+  text-align: center;
+  background-color: rgb(241, 185, 16);
+}
+
+.Starters{
+  height: 200px;
+  width: 60%;
+ background-color: rgb(241, 185, 16);
+ padding: 20px;
+}
+
+.main{
+  display: flex;
+}
+
+img{
+  height: 240px;
+  width: 350px;
+  
+}
+
+body{
+  background-color: azure;
+}
+
+.Special{
+  height: 200px;
+  width: 60%;
+   background-color: rgb(241, 185, 16);
+   padding: 20px;
+}

@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+  
+}
+
+body{
+ 
+   background: linear-gradient(135deg,#6FA4D9,#8A63D2,#E056B5);
+}
+
+.content{
+  height: auto;
+  width: 500px;
+  border: 1px solid white;
+  border-radius: 10px;
+  background-color: white;
+  margin-top: 10%;
+  padding: 10px;
+}
+
+.pic{
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.name{
+  font-size: 20px;
+
+}
+
